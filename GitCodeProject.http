@@ -1,0 +1,6 @@
+@GitCodeProject_HostAddress = http://localhost:5093
+
+GET {{GitCodeProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
